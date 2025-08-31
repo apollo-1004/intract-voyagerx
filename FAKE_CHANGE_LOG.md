@@ -12,3 +12,4 @@
 2025-08-31 18:49:51 +0000 - Fixed issue with database connection pooling
 2025-08-31 14:50:52 +0000 - Added support for web sockets
 2025-08-31 16:33:29 +0000 - Fixed issue with data validation
+2025-08-31 20:01:17 +0000 - Fixed bug in user session management
