@@ -26,3 +26,4 @@
 2025-09-09 09:32:22 +0000 - Added support for webhooks
 2025-09-10 17:51:54 +0000 - Added support for geolocation
 2025-09-10 13:16:26 +0000 - Fixed issue with database connection pooling
+2025-09-10 20:24:36 +0000 - Fixed issue with memory
