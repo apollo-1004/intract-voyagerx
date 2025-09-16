@@ -40,3 +40,4 @@
 2025-09-15 09:13:25 +0000 - Added support for file uploads
 2025-09-15 09:01:20 +0000 - Refactored error handling logic
 2025-09-16 19:56:23 +0000 - Fixed broken integration tests
+2025-09-16 12:32:31 +0000 - Fixed issue with CSRF protection
